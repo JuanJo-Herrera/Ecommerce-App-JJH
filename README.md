@@ -2,40 +2,16 @@
 
 ## 📋 Descripción del Proyecto
 
-Este es un proyecto de **e-commerce completo** que construiremos clase a clase durante el curso de React 2025. Cada semana añadiremos nuevas funcionalidades hasta tener una aplicación completamente funcional.
+Este es un proyecto de **E-commerce completo** construido clase a clase durante el curso de React 2025.
 
-## 🏗️ Estructura del Proyecto
+## 🎯 Dentro de este proyecto usted podrá encontrar:
 
-```
-ecommerce-app/
-├── public/
-│   ├── index.html
-│   └── favicon.ico
-├── src/
-│   ├── components/          # Componentes reutilizables
-│   │   ├── BannerCarousel/
-│   │   ├── Header/
-│   │   ├── Footer/
-│   │   ├── Layout/
-│   │   └── ProductCard/
-│   ├── pages/               # Páginas principales
-│   │   ├── Home.jsx
-│   │   ├── Products.jsx
-│   │   ├── ProductDetail.jsx
-│   │   └── Cart.jsx
-│   ├── services/            # Lógica de servicios
-│   │   └── productService.js
-│   ├── data/                # Datos mock
-│   │   ├── products.json
-│   │   └── homeImages.json
-│   ├── styles/              # Estilos globales
-│   │   ├── index.css
-│   │   └── variables.css
-│   ├── App.jsx
-│   └── index.js
-├── package.json
-└── README.md
-```
+- 🛍️ Catálogo de productos navegable
+- 🛒 Carrito de compras persistente
+- 👤 Autenticación de usuarios
+- 💳 Proceso de checkout
+- 📱 Diseño responsive
+- ⚡ Performance optimizada
 
 ---
 
@@ -85,14 +61,39 @@ ecommerce-app/
 ```
 ---
 
-## 🎯 Dentro de este proyecto usted podrá encontrar:
 
-- 🛍️ Catálogo de productos navegable
-- 🛒 Carrito de compras persistente
-- 👤 Autenticación de usuarios
-- 💳 Proceso de checkout
-- 📱 Diseño responsive
-- ⚡ Performance optimizada
+## 🏗️ Estructura del Proyecto
+
+```
+ecommerce-app/
+├── public/
+│   ├── index.html
+│   └── favicon.ico
+├── src/
+│   ├── components/          # Componentes reutilizables
+│   │   ├── BannerCarousel/
+│   │   ├── Header/
+│   │   ├── Footer/
+│   │   ├── Layout/
+│   │   └── ProductCard/
+│   ├── pages/               # Páginas principales
+│   │   ├── Home.jsx
+│   │   ├── Products.jsx
+│   │   ├── ProductDetail.jsx
+│   │   └── Cart.jsx
+│   ├── services/            # Lógica de servicios
+│   │   └── productService.js
+│   ├── data/                # Datos mock
+│   │   ├── products.json
+│   │   └── homeImages.json
+│   ├── styles/              # Estilos globales
+│   │   ├── index.css
+│   │   └── variables.css
+│   ├── App.jsx
+│   └── index.js
+├── package.json
+└── README.md
+```
 
 ---
 
