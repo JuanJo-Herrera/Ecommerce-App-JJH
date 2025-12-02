@@ -105,7 +105,7 @@ ecommerce-app/
 
 **🏫 Curso:** Inadaptados React 2025
 **👤 Alumno:** Juan José Herrera
-**👨‍💻 Instructor:** Rodrigo Leaños Bermejo
+**👨‍💻 Instructor:** Rodrigo Leaños Bermejo       
 **📅 Periodo:** Septiembre - Diciembre 2025
 
 ---
