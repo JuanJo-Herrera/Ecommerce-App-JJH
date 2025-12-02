@@ -4,6 +4,8 @@
 
 Este es un proyecto de **E-commerce completo** construido clase a clase durante el curso de React 2025.
 
+---
+
 ## 🎯 Dentro de este proyecto usted podrá encontrar:
 
 - 🛍️ Catálogo de productos navegable
@@ -98,6 +100,8 @@ ecommerce-app/
 ---
 
 <div align="center">
+
+##
 
 **🏫 Curso:** Inadaptados React 2025
 **👤 Alumno:** Juan José Herrera
